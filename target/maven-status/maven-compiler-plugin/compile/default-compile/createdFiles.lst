@@ -1,0 +1,12 @@
+com/usermanagement/dto/CreateUserDTO.class
+com/usermanagement/service/UserService.class
+com/usermanagement/controller/UserController.class
+com/usermanagement/dto/UserDTO.class
+com/usermanagement/UserManagementApplication.class
+com/usermanagement/service/UserServiceImpl.class
+com/usermanagement/entity/User$UserBuilder.class
+com/usermanagement/dto/UserDTO$UserDTOBuilder.class
+com/usermanagement/repository/UserRepository.class
+com/usermanagement/entity/User.class
+com/usermanagement/exception/UserNotFoundException.class
+com/usermanagement/dto/UpdateUserDTO.class
